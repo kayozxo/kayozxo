@@ -19,23 +19,6 @@
   </p>
 <p align="right"><strong><samp><i>」</i></samp></strong></p>
 
-```hs
-
-           .             ​ kayozxo@world 
-          .c.           ┌───────────────────────────────┐ 
-         .ccc.           ​ OS : P Manoj
-        .lllll.          ​ Kernel : NERD-DEV 2.25 
-       ..;'olll.         ​ WM : i3wm 
-      .dolllcccl.        ​ Shell : zsh
-     .lcc'   'ccc.       ​ Uptime : 20 years
-    .ccc'     'cc:.      ​ CPU : KZ MAX
-   .cccc'     'c:;..    └───────────────────────────────┘ 
-  ."'             '".     K   A   Y   O   Z   X   O   か 
-
-arch in ~ 
-  λ echo "Be Consistent!"
-```
-<br>
 <p align="center">
 <samp>
   <i>Connect With Me</i>
@@ -65,8 +48,6 @@ arch in ~
   </sup>
 </samp>
 </p>
-
-[![Manoj's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=kayozxo&theme=github-compact)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 <br>
 <p align="center">
